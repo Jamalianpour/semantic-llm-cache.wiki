@@ -318,7 +318,7 @@ docker exec -it ollama ollama pull nomic-embed-text
 
 ## Next Steps
 
-- [Configuration Guide](configuration.md) - Complete configuration reference
-- [Storage Backends](storage-backends.md) - Redis, Elasticsearch, Memory setup details
-- [Embedding Providers](embedding-providers.md) - OpenAI, ONNX, Ollama configuration
-- [Spring Boot Integration](spring-boot-integration.md) - Annotations, aspects, and context resolvers
+- [Configuration Guide](configuration) - Complete configuration reference
+- [Storage Backends](storage-backends) - Redis, Elasticsearch, Memory setup details
+- [Embedding Providers](embedding-providers) - OpenAI, ONNX, Ollama configuration
+- [Spring Boot Integration](spring-boot-integration) - Annotations, aspects, and context resolvers
